@@ -1,0 +1,9 @@
+D:\quanlysinhvien\QuanLySinhVien\quanly\quanly\bin\Debug\quanly.exe.config
+D:\quanlysinhvien\QuanLySinhVien\quanly\quanly\bin\Debug\quanly.exe
+D:\quanlysinhvien\QuanLySinhVien\quanly\quanly\bin\Debug\quanly.pdb
+D:\quanlysinhvien\QuanLySinhVien\quanly\quanly\obj\Debug\quanly.csproj.AssemblyReference.cache
+D:\quanlysinhvien\QuanLySinhVien\quanly\quanly\obj\Debug\quanly.Properties.Resources.resources
+D:\quanlysinhvien\QuanLySinhVien\quanly\quanly\obj\Debug\quanly.csproj.GenerateResource.cache
+D:\quanlysinhvien\QuanLySinhVien\quanly\quanly\obj\Debug\quanly.csproj.CoreCompileInputs.cache
+D:\quanlysinhvien\QuanLySinhVien\quanly\quanly\obj\Debug\quanly.exe
+D:\quanlysinhvien\QuanLySinhVien\quanly\quanly\obj\Debug\quanly.pdb
